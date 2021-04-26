@@ -1,9 +1,9 @@
-Benefits of RimPy Autosorting:
+**Benefits of RimPy Autosorting:**
 1. RimPy will check not only dependencies mentioned in mod itself, it will use Steam DB to check if modder mentioned dependencies on his mod steam page but forgot to include them inside mod.
 2. If you do not use custom rules (rules that you have created but didn't send to github), then after mod sorting your mod list order will be identical to others.
 3. Rule system makes possible creation of custom rules to solve mod conflicts caused by mod order.
 4. Since mod order algorithm the same and mod order mostly the same on all machines, your custom rules will solve issues of other users that had the same issue (you need to share your custom rules for that).
-Mod order guide by Trisscar (https://rwom.fandom.com/wiki/Mod_Order_Guide)  Link is provided just for comparison, you should never apply this Guide to create new rules for RimPy; RimPy autosorting conception described lower in proper section and you should stick to it and not 'the Guide':
+**Mod order guide by Trisscar (https://rwom.fandom.com/wiki/Mod_Order_Guide)  Link is provided just for comparison, you should never apply this Guide to create new rules for RimPy; RimPy autosorting conception described lower in proper section and you should stick to it and not 'the Guide':**
 That mod order guide is written  to make it easier for troubleshooters to solve conflicts manually. Since you group your mods in categories, that is easier to find a mod which may interact with other mods. Since you mess with mods while categorizing that may also randomly solve other issues, or create new (that is true for any changes in mod order).
 RimPy mod sorting conception:
 Mod order does not matter if mods do not interact with each other in the way that causes issues. So we can sort mods as we want to, if that do not cause issues.
