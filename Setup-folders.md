@@ -1,4 +1,4 @@
-RimPy need to know where game files located to work properly. Usually it autodetects folders locations based on deafult paths and registry keys, but sometimes it fails.
+RimPy need to know where game files are located to work properly. Usually it autodetects folders locations based on default paths and registry keys, but sometimes it fails.
 
 If you have Steam version of the game, then all field should be set up:
 ![](https://i.imgur.com/W6SQzlr.png)
