@@ -8,16 +8,16 @@ If you have non Steam version of the game, then Steam mods field should be empty
 
 You can setup folders with three dot `...` buttons next to each field. To clear the field, right click on three dot button next to the field and choose `Clear field` option.
 ### Game folder
-Game folder is a main Rimworld folder, basicly where Rimworld executable file is stored. Usually it is stored here: `D:\Steam\steamapps\common\RimWorld`
+Game folder is a main Rimworld folder, basicly where Rimworld executable file is located. Usually it is here: `D:\Steam\steamapps\common\RimWorld`
 
 ### Config folder
-Config folder stored data needed for game to work properly. It contains your active mod list (ModsConfig.xml file), your saves, game and mods settings. It is usually located here: `%userprofile%/AppData/LocalLow/Ludeon Studios/RimWorld by Ludeon Studios`
+Config folder stores data needed for game to work properly. It contains your active mod list (ModsConfig.xml file), your saves, game and mods settings. It is usually located here: `%userprofile%/AppData/LocalLow/Ludeon Studios/RimWorld by Ludeon Studios`
 
 ### Mod folders
-There are two types of mods in RImworld:
+There are two types of mods in Rimworld:
 - local mods
 - steam mods
 
-Local mods are saved in Rimworld main folder and has next path: `[Rimwolrd folder]/Mods`
+Local mods are located in Rimworld main folder and has next path: `[Rimwolrd folder]/Mods`
 
-Steam mods are stored in your steam folder or steam library and usually it is there: `C:\Steam\steamapps\workshop\content\294100`
+Steam mods are stored in your steam folder or steam library folder. Usually it is there: `C:\Steam\steamapps\workshop\content\294100`
