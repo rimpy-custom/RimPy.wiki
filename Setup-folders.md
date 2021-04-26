@@ -10,12 +10,10 @@ You can setup folders with three dot `...` buttons next to each field. To clear 
 
 ### Game folder
 Game folder is a main Rimworld folder, basicly where Rimworld executable file is located. Usually it is here:
-
 `D:\Steam\steamapps\common\RimWorld`
 
 ### Config folder
 Config folder stores data needed for game to work properly. It contains your active mod list (ModsConfig.xml file), your saves, game and mods settings. It is usually located here:
-
 `%userprofile%/AppData/LocalLow/Ludeon Studios/RimWorld by Ludeon Studios`
 
 ### Mod folders
