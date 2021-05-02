@@ -30,7 +30,7 @@ Testing load orders is fairly simple once you know the conflicting mods. All it 
 ### 6) Creating RimPy Rules
 To create a rule, right click on mod, then choose "Modify/share sorting rule". That will open a dialog in which you may drag/drop one mod from the left column to the right above or below the selected mod. Click save to save your rule.
 
-Bad Rules:
+**Bad Rules:**
 Since any user may create and share rules, there may be situations when user will share a "Bad" rule.
 "Bad" rules do not fix anything and may create troubles for others.
 For example:
