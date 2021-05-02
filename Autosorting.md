@@ -1,7 +1,7 @@
 ## Why do well-known mod order guides are bad?
 Mod order guides are based on believe that all mods should be categorized into groups and groups should be moved one after another in specific order. That approach has it's limitations, there are more cons than pros. For example, it is too time consuming, one mod may be categorized differently by users, mod position may depend on other mods, etc.
 
-**RimPy is based on other conception. That is why you should NEVER apply any mod order guides for autosorting with RimPy. RimPy is based on different approach for sorting - rules system.**
+**RimPy is based on other conception. That is why you should NEVER apply any mod order guides for autosorting with RimPy. RimPy's autosorting is based on different approach - rules system.**
 
 
 ## RimPy mod sorting conception
