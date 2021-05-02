@@ -28,7 +28,7 @@ Once you have isolated the 2+ mods that conflict, you may test load orders.
 Testing load orders is fairly simple once you know the conflicting mods. All it requires is moving one mod above or below the other mod/s that cause conflict. In some cases this may solve your error, and then you may create a load order rule. If this does not solve the error you should report the conflicting mods the the mod author/s.
 
 ### 6) Creating RimPy Rules
-To create a rule, right click on mod, then choose "Change/share sorting rule". That will open a dialog in which you may drag/drop one mod from the left column to the right above or below the selected mod. Click save to save your rule.
+To create a rule, right click on mod, then choose "Modify/share sorting rule". That will open a dialog in which you may drag/drop one mod from the left column to the right above or below the selected mod. Click save to save your rule.
 
 Bad Rules:
 Since any user may create and share rules, there may be situations when user will share a "Bad" rule.
