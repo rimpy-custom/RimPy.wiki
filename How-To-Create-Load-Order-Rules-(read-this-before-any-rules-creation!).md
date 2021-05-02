@@ -1,5 +1,3 @@
-## How To Create Load Order Rules (thank you, Dr_Zhivago, for helping with that)
-
 ### 1) Identifying Errors:
 To start the testing method you must first identify an error. An error usually appears as red text in the debug log once RimWorld boots. It may also appear as a bug in a new save game, with unexpected/odd behavior occuring. Adding or removing mods in an ongoing game will likely give false-positives and is poor practice. Adding/removing mods mid-game should not be done unless you know what you are doing and accept that responsibility. As always you should read mod descriptions/documentation and only report errors that are unmentioned. It should be noted that in all testing it is assumed you always load required depedencies for any mods.
 
@@ -38,3 +36,5 @@ Since any user may create and share rules, there may be situations when user wil
 For example:
 - in some situations you may resolve conflicts between mods with changing load order for only 2 mods. Meaning one mod must load above or below the other. Instead users may create rules that move many other unrelated mods. Do not do that. Troubleshoot with a binary search until conflicting mods are isolated, and rules are as simple as possible.
 - users try to follow a categorical mod order guide and still use RimPy autosorting, because they believe it is the "right way". RimPy is intentionally not designed for categorical mod loading. Creating rules to fit mods into categories without a true need will break RimPy's conception and will end up with circular dependency issues. Submit rules only for mods that interact with each other in the way that causes issues and you are sure that issue exists after testing.
+
+## Thank you, Dr_Zhivago, for helping with manual
