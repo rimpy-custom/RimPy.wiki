@@ -16,7 +16,7 @@ One way of doing this in an organized manner is by removing mods alphabetically.
 
 Once you have identified a mod that is causing a conflict, you must now identify if it is isolated to that mod, or if it is multiple mods conflicting. In order to do this, take note of/save the shortened mod list that produces an error after the first successful binary search. This mod list is your base mod list for identifying the conflict. Now you must test the conflicting mod alone.
 ### 3) Testing a Mod:
-After a successful binary search you must isolate the conflicting mod, and load it alone. This will let you know if it is a mod design issue or inter-mod issue. Loading a mod alone means that you only load Vanilla RimWorld and any required dependencies for the conflicting mod. If the mod loads successfully when alone, you may now assume it is an inter-mod conflict, and not necessarily a design issue with the mod itself(though still possible).
+After a successful binary search you must isolate the conflicting mod, and load it alone. This will let you know if it is a mod design issue or inter-mod issue. Loading a mod alone means that you only load Vanilla RimWorld and any required dependencies for the conflicting mod. If the mod loads successfully when alone, you may now assume it is an inter-mod conflict, and not necessarily a design issue with the mod itself (though still possible).
 
 ### 4) Narrowing a Binary Search:
 Now you have a base mod list that produces an error, and you have determined that the mod in question loads fine on it's own. The next step is a "reverse" binary search. This is essentially keeping the mod in question loaded, while removing the opposing half of the actively loaded mods.
