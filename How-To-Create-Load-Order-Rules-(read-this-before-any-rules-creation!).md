@@ -41,9 +41,9 @@ For example:
 There are three types of rules you are able to create:
 1. Load after rules - mod will be loaded after another mod
 2. Load before - mod will be loaded before other mod
-3. Load bottom - mod will be loaded at the bottom of them list (loadAfter and loadBefore will also be applied to it)*
+3. Load bottom - mod will be loaded at the bottom of them list (loadAfter and loadBefore will also be applied to it)
 
-** *There are lots of false suggestions to put mods at the bottom (from both users and modders), I ask you not to create any loadBottom rules. Instead of creating them, ask on our [Discord server](https://discord.gg/SAx5umn) if we really need that rule. Otherwise database may be bloated with false rules and/or your rule packs may be declined to merge!**
+**There are lots of false suggestions to put mods at the bottom (from both users and modders), I ask you not to create any loadBottom rules. Instead of creating them, ask on our [Discord server](https://discord.gg/SAx5umn) if we really need that rule. Otherwise database may be bloated with false rules and/or your rule packs may be declined to merge!**
 
 
 
