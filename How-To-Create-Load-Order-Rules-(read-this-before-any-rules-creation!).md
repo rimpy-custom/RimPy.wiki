@@ -1,3 +1,4 @@
+Create rules only for mods that interact with each other in the way that causes issues, you can replicate the issue and you know exact mods that causes the issue (you have followed instruction below to do that), never create rule just because you think "that is a good mod order position".
 ### 1) Identifying Errors:
 To start the testing method you must first identify an error. An error usually appears as red text in the debug log once RimWorld boots. It may also appear as a bug in a new save game, with unexpected/odd behavior occuring. Adding or removing mods in an ongoing game will likely give false-positives and is poor practice. Adding/removing mods mid-game should not be done unless you know what you are doing and accept that responsibility. As always you should read mod descriptions/documentation and only report errors that are unmentioned. It should be noted that in all testing it is assumed you always load required depedencies for any mods.
 
