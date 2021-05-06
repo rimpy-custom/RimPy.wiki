@@ -5,7 +5,7 @@ Report issue to our [Discord server](https://discord.gg/SAx5umn), include next d
 3. Crash log file (from `[RimPy folder]\logs`)
 
 ### 2) To disable status bar help in development requests, add next line to Manual section of config.ini file: 
-disableDonationsNotification = True
+disableHelpRequestNotification = True
 
 ### 3) I get "ERROR! Download item failed <numbersblahblah> (I/O Operation failed)" when using RimPy Downloader, how can I fix that?
 Reinstall SteamCMD: delete SteamCMD folder and resetup it in RimPy. Also never run Hamachi when using downloader!
