@@ -18,3 +18,6 @@ You GPU is too old and do not support OpenGL 2 functions. Check if you have open
 Create RimPy.sh file in RimPy folder (with rights chmod +x):   
 `#!/bin/bash`   
 `LD_PRELOAD="libpcre.so.3:$LD_PRELOAD" ./RimPy`
+
+### 6) Can I set startup parameters for game to start, like "-popupwindow"?
+Yes you can, press RMB on Run button to do that.
