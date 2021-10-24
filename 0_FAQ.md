@@ -1,3 +1,6 @@
+### 0) How to update RimPy program?
+Delete RimPy (program) folder. Open SteamWorkshop page, find download link and download new version of RimPy. Unpack program in new folder. Run RimPy. 
+
 ### 1) RimPy crashes
 Report issue to our [Discord server](https://discord.gg/SAx5umn), include next data:
 1. RimPy version you use
